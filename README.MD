@@ -1,0 +1,2 @@
+#ini gua
+#ini elu
