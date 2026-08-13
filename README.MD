@@ -1,2 +1,2 @@
-#ini gua
+#ini Rais
 #ini elu
